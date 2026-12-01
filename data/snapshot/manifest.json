@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-24T02:33:16Z",
+  "fetched_at": "2026-12-01T06:05:18Z",
   "files": {
     "prices_alberta.csv": {
       "rows": 6600,
@@ -23,8 +23,8 @@
       ]
     },
     "stores_calgary.json": {
-      "records": 366,
-      "downloaded": 596
+      "records": 364,
+      "downloaded": 595
     }
   },
   "sources": {

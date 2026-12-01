@@ -720,22 +720,6 @@
   }
  },
  {
-  "getbusid": "13182316",
-  "tradename": "BRIDGELAND MARKET & DELI",
-  "address": "1104 1 AV NE",
-  "comdistnm": "BRIDGELAND/RIVERSIDE",
-  "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES,\nTOBACCO RETAILER",
-  "jobstatusdesc": "Renewal Invoiced",
-  "first_iss_dt": "2011-11-23T14:12:51.000Z",
-  "point": {
-   "type": "Point",
-   "coordinates": [
-    -114.0373543,
-    51.0533998
-   ]
-  }
- },
- {
   "getbusid": "13327168",
   "tradename": "PRETTY SWEET BAKERY",
   "address": "536 42 AV SE",
@@ -757,7 +741,7 @@
   "address": "#300 10816 MACLEOD TR SE",
   "comdistnm": "WILLOW PARK",
   "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES",
-  "jobstatusdesc": "Pending Renewal",
+  "jobstatusdesc": "Renewal Invoiced",
   "first_iss_dt": "2012-01-05T15:38:58.000Z",
   "point": {
    "type": "Point",
@@ -961,11 +945,11 @@
  },
  {
   "getbusid": "13737499",
-  "tradename": "SAFEWAY #227",
+  "tradename": "SAFEWAY MARKET MALL #8816",
   "address": "#C1 3625 SHAGANAPPI TR NW",
   "comdistnm": "VARSITY",
   "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES",
-  "jobstatusdesc": "Pending Renewal",
+  "jobstatusdesc": "Renewal Licensed",
   "first_iss_dt": "2014-01-07T05:33:00.000Z",
   "point": {
    "type": "Point",
@@ -1045,7 +1029,7 @@
   "address": "#105 5005 DALHOUSIE DR NW",
   "comdistnm": "DALHOUSIE",
   "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES",
-  "jobstatusdesc": "Pending Renewal",
+  "jobstatusdesc": "Renewal Invoiced",
   "first_iss_dt": "2017-01-09T12:09:23.000Z",
   "point": {
    "type": "Point",
@@ -1332,8 +1316,8 @@
   "tradename": "PANAH FOODS",
   "address": "#318 3770 WESTWINDS DR NE",
   "comdistnm": "WESTWINDS",
-  "licencetypes": "TOBACCO RETAILER,\nRETAIL DEALER - PREMISES,\nFOOD SERVICE - PREMISES,\nVAPE RETAILER",
-  "jobstatusdesc": "Renewal Licensed",
+  "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES,\nTOBACCO RETAILER,\nVAPE RETAILER",
+  "jobstatusdesc": "Pending Renewal",
   "first_iss_dt": "2015-02-20T08:19:23.000Z",
   "point": {
    "type": "Point",
@@ -1472,12 +1456,28 @@
   }
  },
  {
+  "getbusid": "14024376",
+  "tradename": "SOBEYS NOLAN HILL #5191",
+  "address": "#700 8 NOLAN HILL BV NW",
+  "comdistnm": "NOLAN HILL",
+  "licencetypes": "FOOD SERVICE - PREMISES (SEATING),\nRETAIL DEALER - PREMISES",
+  "jobstatusdesc": "Renewal Licensed",
+  "first_iss_dt": "2015-12-07T09:09:28.000Z",
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    -114.1568244,
+    51.1734748
+   ]
+  }
+ },
+ {
   "getbusid": "14043350",
   "tradename": "REAL CANADIAN SUPERSTORE (THE)",
   "address": "19655 SETON WY SE",
   "comdistnm": "SETON",
   "licencetypes": "FOOD SERVICE - PREMISES,\nFUEL SALES/STORAGE,\nRETAIL DEALER - PREMISES",
-  "jobstatusdesc": "Renewal Invoiced",
+  "jobstatusdesc": "Renewal Licensed",
   "first_iss_dt": "2015-12-15T08:06:11.000Z",
   "point": {
    "type": "Point",
@@ -2368,22 +2368,6 @@
   }
  },
  {
-  "getbusid": "15941396",
-  "tradename": "TOKYO STREET MARKET",
-  "address": "1505 15 AV SW",
-  "comdistnm": "SUNALTA",
-  "licencetypes": "RETAIL DEALER - PREMISES,\nFOOD SERVICE - PREMISES",
-  "jobstatusdesc": "Renewal Licensed",
-  "first_iss_dt": "2021-03-22T07:50:07.000Z",
-  "point": {
-   "type": "Point",
-   "coordinates": [
-    -114.095202,
-    51.0392718
-   ]
-  }
- },
- {
   "getbusid": "15944960",
   "tradename": "ZAMAN ELKHAIR MEDITERRANEAN FOODS",
   "address": "#17 2015 32 AV NE",
@@ -2396,22 +2380,6 @@
    "coordinates": [
     -114.0097196,
     51.0806613
-   ]
-  }
- },
- {
-  "getbusid": "15949217",
-  "tradename": "SAVE ON FOODS",
-  "address": "420 NA'A PZ SW",
-  "comdistnm": "MEDICINE HILL",
-  "licencetypes": "FOOD SERVICE - PREMISES (SEATING),\nRETAIL DEALER - PREMISES",
-  "jobstatusdesc": "Renewal Invoiced",
-  "first_iss_dt": "2020-11-26T11:42:19.000Z",
-  "point": {
-   "type": "Point",
-   "coordinates": [
-    -114.1967767,
-    51.0796607
    ]
   }
  },
@@ -3892,8 +3860,8 @@
   "tradename": "HAPPY FRESH MARKET",
   "address": "#3 5720 SILVER SPRINGS BV NW",
   "comdistnm": "SILVER SPRINGS",
-  "licencetypes": "RETAIL DEALER - PREMISES,\nFOOD SERVICE - PREMISES",
-  "jobstatusdesc": "Licensed",
+  "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES",
+  "jobstatusdesc": "Pending Renewal",
   "first_iss_dt": "2026-02-23T06:11:17.000Z",
   "point": {
    "type": "Point",
@@ -4544,22 +4512,6 @@
   }
  },
  {
-  "getbusid": "16680282",
-  "tradename": "KINGS TABLE PRODUCE MARKET",
-  "address": "#130 3950 SAGE HILL DR NW",
-  "comdistnm": "SAGE HILL",
-  "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES,\nWHOLESALER",
-  "jobstatusdesc": "Renewal Invoiced",
-  "first_iss_dt": "2025-11-25T14:29:53.000Z",
-  "point": {
-   "type": "Point",
-   "coordinates": [
-    -114.1404055,
-    51.1738288
-   ]
-  }
- },
- {
   "getbusid": "16682429",
   "tradename": "FOREST LAWN MEAT WHOLESALE AND RETAIL",
   "address": "#12 5315 17 AV SE",
@@ -4570,8 +4522,8 @@
   "point": {
    "type": "Point",
    "coordinates": [
-    -113.9570147,
-    51.037347
+    -113.9570033,
+    51.0373727
    ]
   }
  },
@@ -5152,6 +5104,22 @@
   }
  },
  {
+  "getbusid": "16842205",
+  "tradename": "TWO RIVERS MEATS ALBERTA",
+  "address": "#64 7930 BOWNESS RD NW",
+  "comdistnm": "BOWNESS",
+  "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES,\nWHOLESALER",
+  "jobstatusdesc": "Licensed",
+  "first_iss_dt": "2026-11-24T12:18:50.000Z",
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    -114.2003393,
+    51.0902637
+   ]
+  }
+ },
+ {
   "getbusid": "169011",
   "tradename": "CALGARY CO-OP #14",
   "address": "#100 250 SHAWVILLE BV SE",
@@ -5189,7 +5157,7 @@
   "address": "2853 32 ST NE",
   "comdistnm": "SUNRIDGE",
   "licencetypes": "CONTRACTOR (NO PROVINCIAL LICENCE REQUIRED),\nFOOD SERVICE - PREMISES (SEATING),\nMOTOR VEHICLE REPAIR AND SERVICE (2-PROV N/R),\nTOBACCO RETAILER,\nVAPE RETAILER,\nWHOLESALER",
-  "jobstatusdesc": "Renewal Invoiced",
+  "jobstatusdesc": "Renewal Licensed",
   "first_iss_dt": "2001-06-01T00:00:00.000Z",
   "point": {
    "type": "Point",
@@ -5269,7 +5237,7 @@
   "address": "5251 COUNTRY HILLS BV NW",
   "comdistnm": "EDGEMONT",
   "licencetypes": "FOOD SERVICE - PREMISES (NO SEATING),\nPHOTOGRAPHER,\nRETAIL DEALER - PREMISES,\nTOBACCO RETAILER,\nVAPE RETAILER",
-  "jobstatusdesc": "Renewal Invoiced",
+  "jobstatusdesc": "Renewal Licensed",
   "first_iss_dt": "2001-06-01T00:00:00.000Z",
   "point": {
    "type": "Point",
@@ -5365,7 +5333,7 @@
   "address": "#F11 3625 SHAGANAPPI TR NW",
   "comdistnm": "VARSITY",
   "licencetypes": "FOOD SERVICE - PREMISES (NO SEATING),\nRETAIL DEALER - PREMISES",
-  "jobstatusdesc": "Renewal Invoiced",
+  "jobstatusdesc": "Renewal Licensed",
   "first_iss_dt": "2001-06-01T00:00:00.000Z",
   "point": {
    "type": "Point",
@@ -5717,7 +5685,7 @@
   "address": "817 19 ST NE",
   "comdistnm": "MAYLAND HEIGHTS",
   "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES,\nTOBACCO RETAILER",
-  "jobstatusdesc": "Pending Renewal",
+  "jobstatusdesc": "Renewal Invoiced",
   "first_iss_dt": "2001-06-01T00:00:00.000Z",
   "point": {
    "type": "Point",
