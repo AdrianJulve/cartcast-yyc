@@ -1,114 +1,4 @@
 REF_DATE,GEO,Products,UOM,VALUE
-2021-10,Alberta,"Beef stewing cuts, per kilogram",Dollars,16.79
-2021-10,Alberta,"Beef striploin cuts, per kilogram",Dollars,25.01
-2021-10,Alberta,"Beef top sirloin cuts, per kilogram",Dollars,19.49
-2021-10,Alberta,"Beef rib cuts, per kilogram",Dollars,23.84
-2021-10,Alberta,"Ground beef, per kilogram",Dollars,10.30
-2021-10,Alberta,"Pork loin cuts, per kilogram",Dollars,10.63
-2021-10,Alberta,"Pork rib cuts, per kilogram",Dollars,11.65
-2021-10,Alberta,"Pork shoulder cuts, per kilogram",Dollars,8.46
-2021-10,Alberta,"Whole chicken, per kilogram",Dollars,6.86
-2021-10,Alberta,"Chicken breasts, per kilogram",Dollars,15.50
-2021-10,Alberta,"Chicken thigh, per kilogram",Dollars,11.14
-2021-10,Alberta,"Chicken drumsticks, per kilogram",Dollars,7.20
-2021-10,Alberta,"Bacon, 500 grams",Dollars,6.77
-2021-10,Alberta,"Wieners, 400 grams",Dollars,3.95
-2021-10,Alberta,"Salmon, per kilogram",Dollars,25.87
-2021-10,Alberta,"Shrimp, 300 grams",Dollars,7.61
-2021-10,Alberta,"Canned salmon, 213 grams",Dollars,4.79
-2021-10,Alberta,"Canned tuna, 170 grams",Dollars,1.59
-2021-10,Alberta,"Meatless burgers, 226 grams",Dollars,5.55
-2021-10,Alberta,"Milk, 1 litre",Dollars,2.57
-2021-10,Alberta,"Milk, 2 litres",Dollars,4.43
-2021-10,Alberta,"Milk, 4 litres",Dollars,5.07
-2021-10,Alberta,"Soy milk, 1.89 litres",Dollars,3.71
-2021-10,Alberta,"Nut milk, 1.89 litres",Dollars,3.74
-2021-10,Alberta,"Cream, 1 litre",Dollars,3.99
-2021-10,Alberta,"Butter, 454 grams",Dollars,5.29
-2021-10,Alberta,"Margarine, 907 grams",Dollars,4.82
-2021-10,Alberta,"Block cheese, 500 grams",Dollars,6.34
-2021-10,Alberta,"Yogurt, 500 grams",Dollars,2.92
-2021-10,Alberta,"Eggs, 1 dozen",Dollars,4.16
-2021-10,Alberta,"Apples, per kilogram",Dollars,3.79
-2021-10,Alberta,"Oranges, per kilogram",Dollars,4.54
-2021-10,Alberta,"Oranges, 1.36 kilograms",Dollars,5.59
-2021-10,Alberta,"Bananas, per kilogram",Dollars,1.74
-2021-10,Alberta,"Pears, per kilogram",Dollars,5.00
-2021-10,Alberta,"Lemons, unit",Dollars,0.87
-2021-10,Alberta,"Limes, unit",Dollars,0.65
-2021-10,Alberta,"Grapes, per kilogram",Dollars,7.35
-2021-10,Alberta,"Cantaloupe, unit",Dollars,3.77
-2021-10,Alberta,"Strawberries, 454 grams",Dollars,4.49
-2021-10,Alberta,"Avocado, unit",Dollars,1.71
-2021-10,Alberta,"Potatoes, 4.54 kilograms",Dollars,6.46
-2021-10,Alberta,"Potatoes, per kilogram",Dollars,4.27
-2021-10,Alberta,"Sweet potatoes, per kilogram",Dollars,2.94
-2021-10,Alberta,"Tomatoes, per kilogram",Dollars,4.25
-2021-10,Alberta,"Cabbage, per kilogram",Dollars,2.06
-2021-10,Alberta,"Carrots, 1.36 kilograms",Dollars,3.40
-2021-10,Alberta,"Onions, per kilogram",Dollars,4.21
-2021-10,Alberta,"Onions, 1.36 kilograms",Dollars,3.59
-2021-10,Alberta,"Celery, unit",Dollars,2.57
-2021-10,Alberta,"Cucumber, unit",Dollars,1.99
-2021-10,Alberta,"Mushrooms, 227 grams",Dollars,2.36
-2021-10,Alberta,"Iceberg lettuce, unit",Dollars,2.58
-2021-10,Alberta,"Romaine lettuce, unit",Dollars,2.54
-2021-10,Alberta,"Broccoli, unit",Dollars,2.91
-2021-10,Alberta,"Peppers, per kilogram",Dollars,6.25
-2021-10,Alberta,"Squash, per kilogram",Dollars,3.34
-2021-10,Alberta,"Salad greens, 142 grams",Dollars,4.20
-2021-10,Alberta,"Frozen french fried potatoes, 750 grams",Dollars,2.41
-2021-10,Alberta,"Frozen green beans, 750 grams",Dollars,3.04
-2021-10,Alberta,"Frozen broccoli, 500 grams",Dollars,3.29
-2021-10,Alberta,"Frozen corn, 750 grams ",Dollars,2.88
-2021-10,Alberta,"Frozen mixed vegetables, 750 grams ",Dollars,3.00
-2021-10,Alberta,"Frozen peas, 750 grams",Dollars,2.83
-2021-10,Alberta,"Frozen pizza, 390 grams",Dollars,4.41
-2021-10,Alberta,"Frozen spinach, 300 grams",Dollars,1.45
-2021-10,Alberta,"Frozen strawberries, 600 grams",Dollars,4.45
-2021-10,Alberta,"White bread, 675 grams",Dollars,3.00
-2021-10,Alberta,"Flatbread and pita, 500 grams ",Dollars,2.94
-2021-10,Alberta,"Crackers and crisp breads, 200 grams ",Dollars,2.31
-2021-10,Alberta,"Cookies and sweet biscuits, 300 grams ",Dollars,2.65
-2021-10,Alberta,"Dry or fresh pasta, 500 grams",Dollars,2.48
-2021-10,Alberta,"Brown rice, 900 grams ",Dollars,5.26
-2021-10,Alberta,"White rice, 2 kilograms",Dollars,8.27
-2021-10,Alberta,"Cereal, 400 grams",Dollars,3.41
-2021-10,Alberta,"Wheat flour, 2.5 kilograms",Dollars,4.70
-2021-10,Alberta,"White sugar, 2 kilograms",Dollars,2.69
-2021-10,Alberta,"Apple juice, 2 litres",Dollars,2.74
-2021-10,Alberta,"Orange juice, 2 litres",Dollars,4.01
-2021-10,Alberta,"Roasted or ground coffee, 340 grams",Dollars,5.12
-2021-10,Alberta,Tea (20 bags),Dollars,3.78
-2021-10,Alberta,"Ketchup, 1 litre",Dollars,3.54
-2021-10,Alberta,"Vegetable oil, 3 litres",Dollars,12.23
-2021-10,Alberta,"Canola oil, 3 litres",Dollars,9.07
-2021-10,Alberta,"Olive oil, 1 litre",Dollars,7.90
-2021-10,Alberta,"Baby food, 128 millilitres",Dollars,1.32
-2021-10,Alberta,"Infant formula, 900 grams ",Dollars,30.38
-2021-10,Alberta,"Peanut butter, 1 kilogram",Dollars,5.03
-2021-10,Alberta,"Mayonnaise, 890 millilitres ",Dollars,5.38
-2021-10,Alberta,"Canned baked beans, 398 millilitres",Dollars,1.37
-2021-10,Alberta,"Canned tomatoes, 796 millilitres",Dollars,1.47
-2021-10,Alberta,"Canned soup, 284 millilitres",Dollars,1.39
-2021-10,Alberta,"Canned beans and lentils, 540 millilitres",Dollars,1.33
-2021-10,Alberta,"Canned corn, 341 millilitres",Dollars,1.23
-2021-10,Alberta,"Canned peach, 398 millilitres",Dollars,2.14
-2021-10,Alberta,"Canned pear, 398 millilitres",Dollars,2.18
-2021-10,Alberta,"Dried lentils, 900 grams",Dollars,2.92
-2021-10,Alberta,"Dry beans and legumes, 900 grams ",Dollars,2.74
-2021-10,Alberta,"Tofu, 350 grams ",Dollars,2.52
-2021-10,Alberta,"Hummus, 227 grams",Dollars,3.39
-2021-10,Alberta,"Salsa, 418 millilitres",Dollars,3.48
-2021-10,Alberta,"Pasta sauce, 650 millilitres",Dollars,2.45
-2021-10,Alberta,"Salad dressing, 475 millilitres",Dollars,2.74
-2021-10,Alberta,"Almonds, 200 grams",Dollars,5.25
-2021-10,Alberta,"Peanuts, 450 grams",Dollars,3.50
-2021-10,Alberta,"Sunflower seeds, 400 grams ",Dollars,4.26
-2021-10,Alberta,"Deodorant, 85 grams",Dollars,6.05
-2021-10,Alberta,"Toothpaste, 100 millilitres",Dollars,3.62
-2021-10,Alberta,"Shampoo, 400 millilitres",Dollars,5.91
-2021-10,Alberta,"Laundry detergent, 4.43 litres",Dollars,14.51
 2021-11,Alberta,"Beef stewing cuts, per kilogram",Dollars,16.99
 2021-11,Alberta,"Beef striploin cuts, per kilogram",Dollars,25.49
 2021-11,Alberta,"Beef top sirloin cuts, per kilogram",Dollars,21.11
@@ -6599,3 +6489,113 @@ REF_DATE,GEO,Products,UOM,VALUE
 2026-09,Alberta,"Toothpaste, 100 millilitres",Dollars,4.67
 2026-09,Alberta,"Shampoo, 400 millilitres",Dollars,7.40
 2026-09,Alberta,"Laundry detergent, 4.43 litres",Dollars,14.52
+2026-10,Alberta,"Beef stewing cuts, per kilogram",Dollars,24.17
+2026-10,Alberta,"Beef striploin cuts, per kilogram",Dollars,30.37
+2026-10,Alberta,"Beef top sirloin cuts, per kilogram",Dollars,24.69
+2026-10,Alberta,"Beef rib cuts, per kilogram",Dollars,31.51
+2026-10,Alberta,"Ground beef, per kilogram",Dollars,18.15
+2026-10,Alberta,"Pork loin cuts, per kilogram",Dollars,9.88
+2026-10,Alberta,"Pork rib cuts, per kilogram",Dollars,11.44
+2026-10,Alberta,"Pork shoulder cuts, per kilogram",Dollars,9.93
+2026-10,Alberta,"Whole chicken, per kilogram",Dollars,10.46
+2026-10,Alberta,"Chicken breasts, per kilogram",Dollars,16.32
+2026-10,Alberta,"Chicken thigh, per kilogram",Dollars,13.56
+2026-10,Alberta,"Chicken drumsticks, per kilogram",Dollars,8.62
+2026-10,Alberta,"Bacon, 500 grams",Dollars,6.67
+2026-10,Alberta,"Wieners, 400 grams",Dollars,4.88
+2026-10,Alberta,"Salmon, per kilogram",Dollars,32.90
+2026-10,Alberta,"Shrimp, 300 grams",Dollars,7.52
+2026-10,Alberta,"Canned salmon, 213 grams",Dollars,6.14
+2026-10,Alberta,"Canned tuna, 170 grams",Dollars,1.68
+2026-10,Alberta,"Meatless burgers, 226 grams",Dollars,7.56
+2026-10,Alberta,"Milk, 1 litre",Dollars,3.25
+2026-10,Alberta,"Milk, 2 litres",Dollars,5.62
+2026-10,Alberta,"Milk, 4 litres",Dollars,6.66
+2026-10,Alberta,"Soy milk, 1.89 litres",Dollars,4.73
+2026-10,Alberta,"Nut milk, 1.89 litres",Dollars,4.51
+2026-10,Alberta,"Cream, 1 litre",Dollars,5.27
+2026-10,Alberta,"Butter, 454 grams",Dollars,5.85
+2026-10,Alberta,"Margarine, 907 grams",Dollars,5.89
+2026-10,Alberta,"Block cheese, 500 grams",Dollars,7.33
+2026-10,Alberta,"Yogurt, 500 grams",Dollars,4.00
+2026-10,Alberta,"Eggs, 1 dozen",Dollars,5.24
+2026-10,Alberta,"Apples, per kilogram",Dollars,4.50
+2026-10,Alberta,"Oranges, per kilogram",Dollars,5.35
+2026-10,Alberta,"Oranges, 1.36 kilograms",Dollars,6.93
+2026-10,Alberta,"Bananas, per kilogram",Dollars,2.09
+2026-10,Alberta,"Pears, per kilogram",Dollars,6.42
+2026-10,Alberta,"Lemons, unit",Dollars,1.15
+2026-10,Alberta,"Limes, unit",Dollars,1.02
+2026-10,Alberta,"Grapes, per kilogram",Dollars,7.88
+2026-10,Alberta,"Cantaloupe, unit",Dollars,4.21
+2026-10,Alberta,"Strawberries, 454 grams",Dollars,5.22
+2026-10,Alberta,"Avocado, unit",Dollars,2.19
+2026-10,Alberta,"Potatoes, 4.54 kilograms",Dollars,6.82
+2026-10,Alberta,"Potatoes, per kilogram",Dollars,4.48
+2026-10,Alberta,"Sweet potatoes, per kilogram",Dollars,4.43
+2026-10,Alberta,"Tomatoes, per kilogram",Dollars,5.11
+2026-10,Alberta,"Cabbage, per kilogram",Dollars,2.49
+2026-10,Alberta,"Carrots, 1.36 kilograms",Dollars,4.43
+2026-10,Alberta,"Onions, per kilogram",Dollars,5.73
+2026-10,Alberta,"Onions, 1.36 kilograms",Dollars,5.10
+2026-10,Alberta,"Celery, unit",Dollars,3.14
+2026-10,Alberta,"Cucumber, unit",Dollars,1.95
+2026-10,Alberta,"Mushrooms, 227 grams",Dollars,2.77
+2026-10,Alberta,"Iceberg lettuce, unit",Dollars,3.92
+2026-10,Alberta,"Romaine lettuce, unit",Dollars,4.00
+2026-10,Alberta,"Broccoli, unit",Dollars,3.71
+2026-10,Alberta,"Peppers, per kilogram",Dollars,7.65
+2026-10,Alberta,"Squash, per kilogram",Dollars,3.05
+2026-10,Alberta,"Salad greens, 142 grams",Dollars,4.70
+2026-10,Alberta,"Frozen french fried potatoes, 750 grams",Dollars,3.23
+2026-10,Alberta,"Frozen green beans, 750 grams",Dollars,4.34
+2026-10,Alberta,"Frozen broccoli, 500 grams",Dollars,3.90
+2026-10,Alberta,"Frozen corn, 750 grams ",Dollars,3.70
+2026-10,Alberta,"Frozen mixed vegetables, 750 grams ",Dollars,3.97
+2026-10,Alberta,"Frozen peas, 750 grams",Dollars,3.67
+2026-10,Alberta,"Frozen pizza, 390 grams",Dollars,4.44
+2026-10,Alberta,"Frozen spinach, 300 grams",Dollars,1.93
+2026-10,Alberta,"Frozen strawberries, 600 grams",Dollars,5.21
+2026-10,Alberta,"White bread, 675 grams",Dollars,3.75
+2026-10,Alberta,"Flatbread and pita, 500 grams ",Dollars,3.38
+2026-10,Alberta,"Crackers and crisp breads, 200 grams ",Dollars,2.70
+2026-10,Alberta,"Cookies and sweet biscuits, 300 grams ",Dollars,3.53
+2026-10,Alberta,"Dry or fresh pasta, 500 grams",Dollars,3.70
+2026-10,Alberta,"Brown rice, 900 grams ",Dollars,5.91
+2026-10,Alberta,"White rice, 2 kilograms",Dollars,9.18
+2026-10,Alberta,"Cereal, 400 grams",Dollars,4.29
+2026-10,Alberta,"Wheat flour, 2.5 kilograms",Dollars,5.26
+2026-10,Alberta,"White sugar, 2 kilograms",Dollars,3.00
+2026-10,Alberta,"Apple juice, 2 litres",Dollars,4.36
+2026-10,Alberta,"Orange juice, 2 litres",Dollars,6.51
+2026-10,Alberta,"Roasted or ground coffee, 340 grams",Dollars,9.10
+2026-10,Alberta,Tea (20 bags),Dollars,4.34
+2026-10,Alberta,"Ketchup, 1 litre",Dollars,4.99
+2026-10,Alberta,"Vegetable oil, 3 litres",Dollars,13.05
+2026-10,Alberta,"Canola oil, 3 litres",Dollars,11.74
+2026-10,Alberta,"Olive oil, 1 litre",Dollars,12.45
+2026-10,Alberta,"Baby food, 128 millilitres",Dollars,1.51
+2026-10,Alberta,"Infant formula, 900 grams ",Dollars,49.99
+2026-10,Alberta,"Peanut butter, 1 kilogram",Dollars,5.81
+2026-10,Alberta,"Mayonnaise, 890 millilitres ",Dollars,6.94
+2026-10,Alberta,"Canned baked beans, 398 millilitres",Dollars,1.97
+2026-10,Alberta,"Canned tomatoes, 796 millilitres",Dollars,2.22
+2026-10,Alberta,"Canned soup, 284 millilitres",Dollars,1.58
+2026-10,Alberta,"Canned beans and lentils, 540 millilitres",Dollars,1.80
+2026-10,Alberta,"Canned corn, 341 millilitres",Dollars,1.60
+2026-10,Alberta,"Canned peach, 398 millilitres",Dollars,2.51
+2026-10,Alberta,"Canned pear, 398 millilitres",Dollars,2.87
+2026-10,Alberta,"Dried lentils, 900 grams",Dollars,3.60
+2026-10,Alberta,"Dry beans and legumes, 900 grams ",Dollars,3.51
+2026-10,Alberta,"Tofu, 350 grams ",Dollars,3.00
+2026-10,Alberta,"Hummus, 227 grams",Dollars,3.83
+2026-10,Alberta,"Salsa, 418 millilitres",Dollars,5.18
+2026-10,Alberta,"Pasta sauce, 650 millilitres",Dollars,3.36
+2026-10,Alberta,"Salad dressing, 475 millilitres",Dollars,3.65
+2026-10,Alberta,"Almonds, 200 grams",Dollars,5.62
+2026-10,Alberta,"Peanuts, 450 grams",Dollars,4.57
+2026-10,Alberta,"Sunflower seeds, 400 grams ",Dollars,5.18
+2026-10,Alberta,"Deodorant, 85 grams",Dollars,8.20
+2026-10,Alberta,"Toothpaste, 100 millilitres",Dollars,4.81
+2026-10,Alberta,"Shampoo, 400 millilitres",Dollars,7.23
+2026-10,Alberta,"Laundry detergent, 4.43 litres",Dollars,15.71

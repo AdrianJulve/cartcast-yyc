@@ -133,7 +133,7 @@
   "address": "100 COUNTRY VILLAGE RD NE",
   "comdistnm": "COVENTRY HILLS",
   "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES,\nSCHOOL (PROV. NOT REQUIRED),\nTOBACCO RETAILER,\nVAPE RETAILER",
-  "jobstatusdesc": "Pending Renewal",
+  "jobstatusdesc": "Renewal Invoiced",
   "first_iss_dt": "2004-01-15T08:45:42.000Z",
   "point": {
    "type": "Point",
@@ -469,7 +469,7 @@
   "address": "3215 17 AV SE",
   "comdistnm": "SOUTHVIEW",
   "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES,\nTOBACCO RETAILER",
-  "jobstatusdesc": "Pending Renewal",
+  "jobstatusdesc": "Renewal Invoiced",
   "first_iss_dt": "2009-01-12T10:55:02.000Z",
   "point": {
    "type": "Point",
@@ -596,8 +596,8 @@
   "tradename": "TRES MARIAS MARKET",
   "address": "2006 34 AV SW",
   "comdistnm": "SOUTH CALGARY",
-  "licencetypes": "RETAIL DEALER - PREMISES,\nALCOHOL BEVERAGE SALES (DRINKING EST/RESTAURANT),\nFOOD SERVICE - PREMISES (SEATING)",
-  "jobstatusdesc": "Renewal Licensed",
+  "licencetypes": "ALCOHOL BEVERAGE SALES (DRINKING EST/RESTAURANT),\nFOOD SERVICE - PREMISES (SEATING),\nRETAIL DEALER - PREMISES",
+  "jobstatusdesc": "Pending Renewal",
   "first_iss_dt": "2025-02-26T15:08:37.000Z",
   "point": {
    "type": "Point",
@@ -788,8 +788,8 @@
   "tradename": "SAVE ON FOODS STORE #6632 SETON",
   "address": "#130 19489 SETON CR SE",
   "comdistnm": "SETON",
-  "licencetypes": "TOBACCO RETAILER,\nRETAIL DEALER - PREMISES,\nFOOD SERVICE - PREMISES (SEATING),\nVAPE RETAILER",
-  "jobstatusdesc": "Renewal Licensed",
+  "licencetypes": "FOOD SERVICE - PREMISES (SEATING),\nRETAIL DEALER - PREMISES,\nTOBACCO RETAILER,\nVAPE RETAILER",
+  "jobstatusdesc": "Pending Renewal",
   "first_iss_dt": "2014-02-25T14:24:41.000Z",
   "point": {
    "type": "Point",
@@ -933,7 +933,7 @@
   "address": "1104 37 ST SW",
   "comdistnm": "ROSSCARROCK",
   "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES",
-  "jobstatusdesc": "Pending Renewal",
+  "jobstatusdesc": "Renewal Invoiced",
   "first_iss_dt": "2014-01-11T05:33:20.000Z",
   "point": {
    "type": "Point",
@@ -1125,7 +1125,7 @@
   "address": "2425 34 AV SW",
   "comdistnm": "GARRISON WOODS",
   "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES",
-  "jobstatusdesc": "Pending Renewal",
+  "jobstatusdesc": "Renewal Invoiced",
   "first_iss_dt": "2014-01-11T05:33:22.000Z",
   "point": {
    "type": "Point",
@@ -1748,8 +1748,8 @@
   "tradename": "ALAMAL GROCERY",
   "address": "#101 4908 17 AV SE",
   "comdistnm": "FOREST LAWN",
-  "licencetypes": "RETAIL DEALER - PREMISES,\nFOOD SERVICE - PREMISES (SEATING)",
-  "jobstatusdesc": "Renewal Licensed",
+  "licencetypes": "FOOD SERVICE - PREMISES (SEATING),\nRETAIL DEALER - PREMISES",
+  "jobstatusdesc": "Pending Renewal",
   "first_iss_dt": "2018-02-27T15:51:51.000Z",
   "point": {
    "type": "Point",
@@ -1852,22 +1852,6 @@
    "coordinates": [
     -113.9963768,
     51.0804339
-   ]
-  }
- },
- {
-  "getbusid": "14956270",
-  "tradename": "M&M FOOD MARKET - COUNTRY HILLS",
-  "address": "#513 500 COUNTRY HILLS BV NE",
-  "comdistnm": "COUNTRY HILLS VILLAGE",
-  "licencetypes": "FOOD SERVICE - PREMISES (NO SEATING),\nRETAIL DEALER - PREMISES",
-  "jobstatusdesc": "Renewal Invoiced",
-  "first_iss_dt": "2018-12-01T05:34:08.000Z",
-  "point": {
-   "type": "Point",
-   "coordinates": [
-    -114.0555347,
-    51.1549446
    ]
   }
  },
@@ -2388,8 +2372,8 @@
   "tradename": "KHALID HALAL MEAT AND GROCERY",
   "address": "#104 4515 MACLEOD TR SW",
   "comdistnm": "PARKHILL",
-  "licencetypes": "TOBACCO RETAILER,\nRETAIL DEALER - PREMISES,\nFOOD SERVICE - PREMISES,\nVAPE RETAILER",
-  "jobstatusdesc": "Renewal Licensed",
+  "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES,\nTOBACCO RETAILER,\nVAPE RETAILER",
+  "jobstatusdesc": "Pending Renewal",
   "first_iss_dt": "2021-03-02T09:32:46.000Z",
   "point": {
    "type": "Point",
@@ -2468,8 +2452,8 @@
   "tradename": "PUNJABI CHULHA GROCERY STORE",
   "address": "89 MARTINDALE BV NE",
   "comdistnm": "MARTINDALE",
-  "licencetypes": "TOBACCO RETAILER,\nRETAIL DEALER - PREMISES,\nFOOD SERVICE - PREMISES",
-  "jobstatusdesc": "Renewal Licensed",
+  "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES,\nTOBACCO RETAILER",
+  "jobstatusdesc": "Pending Renewal",
   "first_iss_dt": "2021-02-26T07:49:06.000Z",
   "point": {
    "type": "Point",
@@ -2581,7 +2565,7 @@
   "address": "#1900 6004 COUNTRY HILLS BV NE",
   "comdistnm": "SKYVIEW RANCH",
   "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES",
-  "jobstatusdesc": "Renewal Licensed",
+  "jobstatusdesc": "Pending Renewal",
   "first_iss_dt": "2022-02-25T08:59:56.000Z",
   "point": {
    "type": "Point",
@@ -3125,7 +3109,7 @@
   "address": "#100 200 HARTELL WY SE",
   "comdistnm": "LEGACY",
   "licencetypes": "FOOD SERVICE - PREMISES (SEATING),\nRETAIL DEALER - PREMISES",
-  "jobstatusdesc": "Pending Renewal",
+  "jobstatusdesc": "Renewal Invoiced",
   "first_iss_dt": "2023-01-12T11:04:01.000Z",
   "point": {
    "type": "Point",
@@ -3552,22 +3536,6 @@
   }
  },
  {
-  "getbusid": "16417578",
-  "tradename": "ANDREWS NO FRILLS",
-  "address": "#119 5401 TEMPLE DR NE",
-  "comdistnm": "TEMPLE",
-  "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES",
-  "jobstatusdesc": "Renewal Licensed",
-  "first_iss_dt": "2024-08-13T15:24:24.000Z",
-  "point": {
-   "type": "Point",
-   "coordinates": [
-    -113.9555736,
-    51.0851393
-   ]
-  }
- },
- {
   "getbusid": "16417594",
   "tradename": "STOCKLAND MARKET",
   "address": "#125 150 NOLANRIDGE CO NW",
@@ -3636,8 +3604,8 @@
   "tradename": "M AND M FOOD MARKET",
   "address": "#220 20 LONGVIEW CM SE",
   "comdistnm": "LEGACY",
-  "licencetypes": "RETAIL DEALER - PREMISES,\nFOOD SERVICE - PREMISES",
-  "jobstatusdesc": "Renewal Licensed",
+  "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES",
+  "jobstatusdesc": "Pending Renewal",
   "first_iss_dt": "2024-02-26T11:24:37.000Z",
   "point": {
    "type": "Point",
@@ -4261,7 +4229,7 @@
   "address": "#108 5809 MACLEOD TR SW",
   "comdistnm": "WINDSOR PARK",
   "licencetypes": "FOOD SERVICE - PREMISES (SEATING),\nRETAIL DEALER - PREMISES",
-  "jobstatusdesc": "Pending Renewal",
+  "jobstatusdesc": "Renewal Invoiced",
   "first_iss_dt": "2026-01-15T13:18:25.000Z",
   "point": {
    "type": "Point",
@@ -4480,6 +4448,22 @@
   }
  },
  {
+  "getbusid": "16673543",
+  "tradename": "HARMAN NO FRILLS",
+  "address": "#200 4501 17 AV SE",
+  "comdistnm": "FOREST LAWN",
+  "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES",
+  "jobstatusdesc": "Renewal Licensed",
+  "first_iss_dt": "2025-11-12T08:41:40.000Z",
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    -113.9693886,
+    51.0366084
+   ]
+  }
+ },
+ {
   "getbusid": "16674525",
   "tradename": "MORIELS OASIS MARKET",
   "address": "#1113 19605 WALDEN BV SE",
@@ -4508,6 +4492,22 @@
    "coordinates": [
     -114.1545001,
     51.0827189
+   ]
+  }
+ },
+ {
+  "getbusid": "16680282",
+  "tradename": "KINGS TABLE PRODUCE MARKET",
+  "address": "#130 3950 SAGE HILL DR NW",
+  "comdistnm": "SAGE HILL",
+  "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES,\nWHOLESALER",
+  "jobstatusdesc": "Renewal Licensed",
+  "first_iss_dt": "2025-11-25T14:29:53.000Z",
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    -114.1404055,
+    51.1738288
    ]
   }
  },
@@ -5205,7 +5205,7 @@
   "address": "#111 575 28 ST SE",
   "comdistnm": "ALBERT PARK/RADISSON HEIGHTS",
   "licencetypes": "FOOD SERVICE - PREMISES (NO SEATING)",
-  "jobstatusdesc": "Renewal Invoiced",
+  "jobstatusdesc": "Renewal Licensed",
   "first_iss_dt": "2020-01-20T08:08:36.000Z",
   "point": {
    "type": "Point",
@@ -5300,8 +5300,8 @@
   "tradename": "WAL-MART CANADA #3009",
   "address": "1212 37 ST SW",
   "comdistnm": "ROSSCARROCK",
-  "licencetypes": "RETAIL DEALER - PREMISES,\nFOOD SERVICE - PREMISES",
-  "jobstatusdesc": "Renewal Licensed",
+  "licencetypes": "FOOD SERVICE - PREMISES,\nRETAIL DEALER - PREMISES",
+  "jobstatusdesc": "Pending Renewal",
   "first_iss_dt": "2001-06-01T00:00:00.000Z",
   "point": {
    "type": "Point",
@@ -5781,7 +5781,7 @@
   "address": "#100 15915 MACLEOD TR SE",
   "comdistnm": "SHAWNESSY",
   "licencetypes": "FOOD SERVICE - PREMISES,\nPHOTOGRAPHER,\nRETAIL DEALER - PREMISES,\nTOBACCO RETAILER",
-  "jobstatusdesc": "Pending Renewal",
+  "jobstatusdesc": "Renewal Invoiced",
   "first_iss_dt": "2001-06-01T00:00:00.000Z",
   "point": {
    "type": "Point",
