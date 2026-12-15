@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T04:36:33Z",
+  "fetched_at": "2026-12-15T12:11:22Z",
   "files": {
     "prices_alberta.csv": {
       "rows": 6600,
@@ -8,8 +8,8 @@
       "products": 110
     },
     "cpi_calgary_alberta.csv": {
-      "rows": 426,
-      "latest_month": "2026-10",
+      "rows": 429,
+      "latest_month": "2026-11",
       "geographies": [
         "Alberta",
         "Calgary, Alberta"
@@ -23,8 +23,8 @@
       ]
     },
     "stores_calgary.json": {
-      "records": 364,
-      "downloaded": 595
+      "records": 362,
+      "downloaded": 593
     }
   },
   "sources": {
